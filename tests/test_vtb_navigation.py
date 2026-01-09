@@ -2,7 +2,7 @@ import pytest
 import time
 from selenium.webdriver.common.by import By  # Импортируем By
 from pages.vtb_pages import VtbMainPage, VtbDepositsPage, VtbVkladRPage
-
+#это автотест 09 янвяря 2026
 
 class TestVtbNavigation:
     """Тесты навигации по сайту ВТБ"""
