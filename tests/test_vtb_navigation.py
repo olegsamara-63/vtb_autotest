@@ -1,8 +1,8 @@
 import pytest
 import time
 from selenium.webdriver.common.by import By  # Импортируем By
-from pages.vtb_pages import VtbMainPage, VtbDepositsPage, VtbVkladRPage
-#это автотест 09 янвяря 2026
+from pages.vtb_pages import VtbMainPage, VtbDepositsPage, VtbVkladRPage, VtbDvojnayaVygodaPage, VtbInvesticiiPDSPage
+#это автотест 10 янвяря 2026 изменения - теперь ещё две ссылки тестируются 
 
 class TestVtbNavigation:
     """Тесты навигации по сайту ВТБ"""
@@ -99,3 +99,21 @@ class TestVtbNavigation:
             print("Пробуем альтернативный способ...")
             self.driver.get("https://www.vtb.ru/personal/vklady-i-scheta/")
             print(f"Прямой переход на: {self.driver.current_url}")
+
+            print("Пробуем альтернативный способ...")
+            self.driver.get("https://www.vtb.ru/personal/vklady-i-scheta/dvojnaya-vygoda/")
+            print(f"Прямой переход на: {self.driver.current_url}")  
+
+            print("Пробуем альтернативный способ...")
+            self.driver.get("https://www.vtb.ru/personal/investicii/pds/")
+            print(f"Прямой переход на: {self.driver.current_url}") 
+
+            print("Пробуем альтернативный способ...")
+            self.driver.get("https://www.vtb.ru/personal/investicii/ops/")
+            print(f"Прямой переход на: {self.driver.current_url}") 
+
+            print("Пробуем альтернативный способ...")
+            self.driver.get("https://npo.vtbnpf.ru/services/ev-from-ops-to-pds/auth-esia/?utm_source=vtb_online/")
+            print(f"Прямой переход на: {self.driver.current_url}") 
+
+                     
