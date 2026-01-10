@@ -95,7 +95,7 @@ class TestVtbNavigation:
         except Exception as e:
             print(f"\n✗ Ошибка при переходе: {e}")
             
-            # Попробуем альтернативный способ
+            # Попробуем альтернативный способ для перехода на несколько страниц сайта
             print("Пробуем альтернативный способ...")
             self.driver.get("https://www.vtb.ru/personal/vklady-i-scheta/")
             print(f"Прямой переход на: {self.driver.current_url}")
